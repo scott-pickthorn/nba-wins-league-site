@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T15:00:40.691Z",
+  "lastUpdated": "2026-12-02T20:44:42.033Z",
   "teams": [
     {
       "team_id": 11,
@@ -34,7 +34,7 @@
       "name": "Chicago",
       "mascot": "Bulls",
       "abbreviation": "CHI",
-      "wins": 7
+      "wins": 8
     },
     {
       "team_id": 7,
@@ -76,21 +76,21 @@
       "name": "Houston",
       "mascot": "Rockets",
       "abbreviation": "HOU",
-      "wins": 16
+      "wins": 17
     },
     {
       "team_id": 9,
       "name": "Indiana",
       "mascot": "Pacers",
       "abbreviation": "IND",
-      "wins": 6
+      "wins": 7
     },
     {
       "team_id": 22,
       "name": "LA",
       "mascot": "Clippers",
       "abbreviation": "LAC",
-      "wins": 4
+      "wins": 5
     },
     {
       "team_id": 23,
@@ -111,7 +111,7 @@
       "name": "Miami",
       "mascot": "Heat",
       "abbreviation": "MIA",
-      "wins": 12
+      "wins": 13
     },
     {
       "team_id": 10,
@@ -125,7 +125,7 @@
       "name": "Minnesota",
       "mascot": "Timberwolves",
       "abbreviation": "MIN",
-      "wins": 15
+      "wins": 16
     },
     {
       "team_id": 29,
@@ -160,7 +160,7 @@
       "name": "Philadelphia",
       "mascot": "76ers",
       "abbreviation": "PHI",
-      "wins": 16
+      "wins": 17
     },
     {
       "team_id": 24,
@@ -202,7 +202,7 @@
       "name": "Utah",
       "mascot": "Jazz",
       "abbreviation": "UTA",
-      "wins": 4
+      "wins": 5
     },
     {
       "team_id": 15,
@@ -246,7 +246,7 @@
       "name": "Chicago",
       "mascot": "Bulls",
       "abbreviation": "CHI",
-      "wins": 7
+      "wins": 8
     },
     "CLE": {
       "team_id": 7,
@@ -288,21 +288,21 @@
       "name": "Houston",
       "mascot": "Rockets",
       "abbreviation": "HOU",
-      "wins": 16
+      "wins": 17
     },
     "IND": {
       "team_id": 9,
       "name": "Indiana",
       "mascot": "Pacers",
       "abbreviation": "IND",
-      "wins": 6
+      "wins": 7
     },
     "LAC": {
       "team_id": 22,
       "name": "LA",
       "mascot": "Clippers",
       "abbreviation": "LAC",
-      "wins": 4
+      "wins": 5
     },
     "LAL": {
       "team_id": 23,
@@ -323,7 +323,7 @@
       "name": "Miami",
       "mascot": "Heat",
       "abbreviation": "MIA",
-      "wins": 12
+      "wins": 13
     },
     "MIL": {
       "team_id": 10,
@@ -337,7 +337,7 @@
       "name": "Minnesota",
       "mascot": "Timberwolves",
       "abbreviation": "MIN",
-      "wins": 15
+      "wins": 16
     },
     "NOP": {
       "team_id": 29,
@@ -372,7 +372,7 @@
       "name": "Philadelphia",
       "mascot": "76ers",
       "abbreviation": "PHI",
-      "wins": 16
+      "wins": 17
     },
     "PHX": {
       "team_id": 24,
@@ -414,7 +414,7 @@
       "name": "Utah",
       "mascot": "Jazz",
       "abbreviation": "UTA",
-      "wins": 4
+      "wins": 5
     },
     "WAS": {
       "team_id": 15,
