@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T00:21:13.616Z",
+  "lastUpdated": "2026-12-04T13:30:34.591Z",
   "teams": [
     {
       "team_id": 11,
@@ -41,7 +41,7 @@
       "name": "Cleveland",
       "mascot": "Cavaliers",
       "abbreviation": "CLE",
-      "wins": 9
+      "wins": 10
     },
     {
       "team_id": 26,
@@ -111,7 +111,7 @@
       "name": "Miami",
       "mascot": "Heat",
       "abbreviation": "MIA",
-      "wins": 13
+      "wins": 14
     },
     {
       "team_id": 10,
@@ -174,7 +174,7 @@
       "name": "Portland",
       "mascot": "Trailblazers",
       "abbreviation": "POR",
-      "wins": 14
+      "wins": 15
     },
     {
       "team_id": 25,
@@ -253,7 +253,7 @@
       "name": "Cleveland",
       "mascot": "Cavaliers",
       "abbreviation": "CLE",
-      "wins": 9
+      "wins": 10
     },
     "DAL": {
       "team_id": 26,
@@ -323,7 +323,7 @@
       "name": "Miami",
       "mascot": "Heat",
       "abbreviation": "MIA",
-      "wins": 13
+      "wins": 14
     },
     "MIL": {
       "team_id": 10,
@@ -386,7 +386,7 @@
       "name": "Portland",
       "mascot": "Trailblazers",
       "abbreviation": "POR",
-      "wins": 14
+      "wins": 15
     },
     "SAC": {
       "team_id": 25,
