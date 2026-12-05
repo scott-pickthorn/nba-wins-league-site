@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-04T13:30:34.591Z",
+  "lastUpdated": "2026-12-05T06:45:23.455Z",
   "teams": [
     {
       "team_id": 11,
       "name": "Atlanta",
       "mascot": "Hawks",
       "abbreviation": "ATL",
-      "wins": 13
+      "wins": 14
     },
     {
       "team_id": 1,
@@ -188,7 +188,7 @@
       "name": "San Antonio",
       "mascot": "Spurs",
       "abbreviation": "SAS",
-      "wins": 18
+      "wins": 19
     },
     {
       "team_id": 5,
@@ -218,7 +218,7 @@
       "name": "Atlanta",
       "mascot": "Hawks",
       "abbreviation": "ATL",
-      "wins": 13
+      "wins": 14
     },
     "BOS": {
       "team_id": 1,
@@ -400,7 +400,7 @@
       "name": "San Antonio",
       "mascot": "Spurs",
       "abbreviation": "SAS",
-      "wins": 18
+      "wins": 19
     },
     "TOR": {
       "team_id": 5,
