@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T06:45:23.455Z",
+  "lastUpdated": "2026-12-06T06:32:43.842Z",
   "teams": [
     {
       "team_id": 11,
@@ -13,7 +13,7 @@
       "name": "Boston",
       "mascot": "Celtics",
       "abbreviation": "BOS",
-      "wins": 14
+      "wins": 15
     },
     {
       "team_id": 2,
@@ -104,7 +104,7 @@
       "name": "Memphis",
       "mascot": "Grizzlies",
       "abbreviation": "MEM",
-      "wins": 15
+      "wins": 16
     },
     {
       "team_id": 13,
@@ -225,7 +225,7 @@
       "name": "Boston",
       "mascot": "Celtics",
       "abbreviation": "BOS",
-      "wins": 14
+      "wins": 15
     },
     "BKN": {
       "team_id": 2,
@@ -316,7 +316,7 @@
       "name": "Memphis",
       "mascot": "Grizzlies",
       "abbreviation": "MEM",
-      "wins": 15
+      "wins": 16
     },
     "MIA": {
       "team_id": 13,
