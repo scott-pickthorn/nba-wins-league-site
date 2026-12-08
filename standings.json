@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T07:02:00.628Z",
+  "lastUpdated": "2026-12-08T10:19:01.118Z",
   "teams": [
     {
       "team_id": 11,
@@ -20,7 +20,7 @@
       "name": "Brooklyn",
       "mascot": "Nets",
       "abbreviation": "BKN",
-      "wins": 6
+      "wins": 7
     },
     {
       "team_id": 12,
@@ -69,7 +69,7 @@
       "name": "Golden State",
       "mascot": "Warriors",
       "abbreviation": "GSW",
-      "wins": 11
+      "wins": 12
     },
     {
       "team_id": 27,
@@ -83,7 +83,7 @@
       "name": "Indiana",
       "mascot": "Pacers",
       "abbreviation": "IND",
-      "wins": 8
+      "wins": 9
     },
     {
       "team_id": 22,
@@ -195,7 +195,7 @@
       "name": "Toronto",
       "mascot": "Raptors",
       "abbreviation": "TOR",
-      "wins": 8
+      "wins": 9
     },
     {
       "team_id": 20,
@@ -232,7 +232,7 @@
       "name": "Brooklyn",
       "mascot": "Nets",
       "abbreviation": "BKN",
-      "wins": 6
+      "wins": 7
     },
     "CHA": {
       "team_id": 12,
@@ -281,7 +281,7 @@
       "name": "Golden State",
       "mascot": "Warriors",
       "abbreviation": "GSW",
-      "wins": 11
+      "wins": 12
     },
     "HOU": {
       "team_id": 27,
@@ -295,7 +295,7 @@
       "name": "Indiana",
       "mascot": "Pacers",
       "abbreviation": "IND",
-      "wins": 8
+      "wins": 9
     },
     "LAC": {
       "team_id": 22,
@@ -407,7 +407,7 @@
       "name": "Toronto",
       "mascot": "Raptors",
       "abbreviation": "TOR",
-      "wins": 8
+      "wins": 9
     },
     "UTA": {
       "team_id": 20,
