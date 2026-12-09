@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T10:19:01.118Z",
+  "lastUpdated": "2026-12-09T10:22:29.659Z",
   "teams": [
     {
       "team_id": 11,
@@ -13,7 +13,7 @@
       "name": "Boston",
       "mascot": "Celtics",
       "abbreviation": "BOS",
-      "wins": 15
+      "wins": 16
     },
     {
       "team_id": 2,
@@ -188,7 +188,7 @@
       "name": "San Antonio",
       "mascot": "Spurs",
       "abbreviation": "SAS",
-      "wins": 19
+      "wins": 20
     },
     {
       "team_id": 5,
@@ -225,7 +225,7 @@
       "name": "Boston",
       "mascot": "Celtics",
       "abbreviation": "BOS",
-      "wins": 15
+      "wins": 16
     },
     "BKN": {
       "team_id": 2,
@@ -400,7 +400,7 @@
       "name": "San Antonio",
       "mascot": "Spurs",
       "abbreviation": "SAS",
-      "wins": 19
+      "wins": 20
     },
     "TOR": {
       "team_id": 5,
