@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T13:41:43.207Z",
+  "lastUpdated": "2026-12-11T14:12:42.530Z",
   "teams": [
     {
       "team_id": 11,
@@ -20,7 +20,7 @@
       "name": "Brooklyn",
       "mascot": "Nets",
       "abbreviation": "BKN",
-      "wins": 7
+      "wins": 8
     },
     {
       "team_id": 12,
@@ -34,7 +34,7 @@
       "name": "Chicago",
       "mascot": "Bulls",
       "abbreviation": "CHI",
-      "wins": 8
+      "wins": 9
     },
     {
       "team_id": 7,
@@ -48,7 +48,7 @@
       "name": "Dallas",
       "mascot": "Mavericks",
       "abbreviation": "DAL",
-      "wins": 12
+      "wins": 13
     },
     {
       "team_id": 16,
@@ -62,21 +62,21 @@
       "name": "Detroit",
       "mascot": "Pistons",
       "abbreviation": "DET",
-      "wins": 14
+      "wins": 15
     },
     {
       "team_id": 21,
       "name": "Golden State",
       "mascot": "Warriors",
       "abbreviation": "GSW",
-      "wins": 12
+      "wins": 13
     },
     {
       "team_id": 27,
       "name": "Houston",
       "mascot": "Rockets",
       "abbreviation": "HOU",
-      "wins": 18
+      "wins": 19
     },
     {
       "team_id": 9,
@@ -111,7 +111,7 @@
       "name": "Miami",
       "mascot": "Heat",
       "abbreviation": "MIA",
-      "wins": 14
+      "wins": 15
     },
     {
       "team_id": 10,
@@ -139,14 +139,14 @@
       "name": "New York",
       "mascot": "Knicks",
       "abbreviation": "NYK",
-      "wins": 12
+      "wins": 13
     },
     {
       "team_id": 18,
       "name": "Oklahoma City",
       "mascot": "Thunder",
       "abbreviation": "OKC",
-      "wins": 11
+      "wins": 12
     },
     {
       "team_id": 14,
@@ -181,7 +181,7 @@
       "name": "Sacramento",
       "mascot": "Kings",
       "abbreviation": "SAC",
-      "wins": 2
+      "wins": 3
     },
     {
       "team_id": 30,
@@ -195,21 +195,21 @@
       "name": "Toronto",
       "mascot": "Raptors",
       "abbreviation": "TOR",
-      "wins": 9
+      "wins": 10
     },
     {
       "team_id": 20,
       "name": "Utah",
       "mascot": "Jazz",
       "abbreviation": "UTA",
-      "wins": 6
+      "wins": 7
     },
     {
       "team_id": 15,
       "name": "Washington",
       "mascot": "Wizards",
       "abbreviation": "WAS",
-      "wins": 8
+      "wins": 9
     }
   ],
   "teamsByAbbr": {
@@ -232,7 +232,7 @@
       "name": "Brooklyn",
       "mascot": "Nets",
       "abbreviation": "BKN",
-      "wins": 7
+      "wins": 8
     },
     "CHA": {
       "team_id": 12,
@@ -246,7 +246,7 @@
       "name": "Chicago",
       "mascot": "Bulls",
       "abbreviation": "CHI",
-      "wins": 8
+      "wins": 9
     },
     "CLE": {
       "team_id": 7,
@@ -260,7 +260,7 @@
       "name": "Dallas",
       "mascot": "Mavericks",
       "abbreviation": "DAL",
-      "wins": 12
+      "wins": 13
     },
     "DEN": {
       "team_id": 16,
@@ -274,21 +274,21 @@
       "name": "Detroit",
       "mascot": "Pistons",
       "abbreviation": "DET",
-      "wins": 14
+      "wins": 15
     },
     "GSW": {
       "team_id": 21,
       "name": "Golden State",
       "mascot": "Warriors",
       "abbreviation": "GSW",
-      "wins": 12
+      "wins": 13
     },
     "HOU": {
       "team_id": 27,
       "name": "Houston",
       "mascot": "Rockets",
       "abbreviation": "HOU",
-      "wins": 18
+      "wins": 19
     },
     "IND": {
       "team_id": 9,
@@ -323,7 +323,7 @@
       "name": "Miami",
       "mascot": "Heat",
       "abbreviation": "MIA",
-      "wins": 14
+      "wins": 15
     },
     "MIL": {
       "team_id": 10,
@@ -351,14 +351,14 @@
       "name": "New York",
       "mascot": "Knicks",
       "abbreviation": "NYK",
-      "wins": 12
+      "wins": 13
     },
     "OKC": {
       "team_id": 18,
       "name": "Oklahoma City",
       "mascot": "Thunder",
       "abbreviation": "OKC",
-      "wins": 11
+      "wins": 12
     },
     "ORL": {
       "team_id": 14,
@@ -393,7 +393,7 @@
       "name": "Sacramento",
       "mascot": "Kings",
       "abbreviation": "SAC",
-      "wins": 2
+      "wins": 3
     },
     "SAS": {
       "team_id": 30,
@@ -407,21 +407,21 @@
       "name": "Toronto",
       "mascot": "Raptors",
       "abbreviation": "TOR",
-      "wins": 9
+      "wins": 10
     },
     "UTA": {
       "team_id": 20,
       "name": "Utah",
       "mascot": "Jazz",
       "abbreviation": "UTA",
-      "wins": 6
+      "wins": 7
     },
     "WAS": {
       "team_id": 15,
       "name": "Washington",
       "mascot": "Wizards",
       "abbreviation": "WAS",
-      "wins": 8
+      "wins": 9
     }
   }
 }
