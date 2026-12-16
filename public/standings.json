@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T18:56:39.887Z",
+  "lastUpdated": "2026-12-16T11:22:41.444Z",
   "teams": [
     {
       "team_id": 11,
@@ -55,7 +55,7 @@
       "name": "Denver",
       "mascot": "Nuggets",
       "abbreviation": "DEN",
-      "wins": 13
+      "wins": 14
     },
     {
       "team_id": 8,
@@ -188,7 +188,7 @@
       "name": "San Antonio",
       "mascot": "Spurs",
       "abbreviation": "SAS",
-      "wins": 21
+      "wins": 22
     },
     {
       "team_id": 5,
@@ -267,7 +267,7 @@
       "name": "Denver",
       "mascot": "Nuggets",
       "abbreviation": "DEN",
-      "wins": 13
+      "wins": 14
     },
     "DET": {
       "team_id": 8,
@@ -400,7 +400,7 @@
       "name": "San Antonio",
       "mascot": "Spurs",
       "abbreviation": "SAS",
-      "wins": 21
+      "wins": 22
     },
     "TOR": {
       "team_id": 5,
