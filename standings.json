@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T05:07:08.330Z",
+  "lastUpdated": "2026-12-17T12:37:54.484Z",
   "teams": [
     {
       "team_id": 11,
@@ -97,7 +97,7 @@
       "name": "Los Angeles",
       "mascot": "Lakers",
       "abbreviation": "LAL",
-      "wins": 19
+      "wins": 20
     },
     {
       "team_id": 28,
@@ -309,7 +309,7 @@
       "name": "Los Angeles",
       "mascot": "Lakers",
       "abbreviation": "LAL",
-      "wins": 19
+      "wins": 20
     },
     "MEM": {
       "team_id": 28,
