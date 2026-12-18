@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-18T04:34:41.083Z",
+  "lastUpdated": "2026-12-18T10:59:09.080Z",
   "teams": [
     {
       "team_id": 11,
       "name": "Atlanta",
       "mascot": "Hawks",
       "abbreviation": "ATL",
-      "wins": 15
+      "wins": 16
     },
     {
       "team_id": 1,
@@ -218,7 +218,7 @@
       "name": "Atlanta",
       "mascot": "Hawks",
       "abbreviation": "ATL",
-      "wins": 15
+      "wins": 16
     },
     "BOS": {
       "team_id": 1,
