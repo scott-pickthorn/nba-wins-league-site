@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-19T10:30:48.669Z",
+  "lastUpdated": "2026-12-20T04:10:52.207Z",
   "teams": [
     {
       "team_id": 11,
       "name": "Atlanta",
       "mascot": "Hawks",
       "abbreviation": "ATL",
-      "wins": 16
+      "wins": 17
     },
     {
       "team_id": 1,
@@ -48,7 +48,7 @@
       "name": "Dallas",
       "mascot": "Mavericks",
       "abbreviation": "DAL",
-      "wins": 15
+      "wins": 16
     },
     {
       "team_id": 16,
@@ -174,7 +174,7 @@
       "name": "Portland",
       "mascot": "Trailblazers",
       "abbreviation": "POR",
-      "wins": 16
+      "wins": 17
     },
     {
       "team_id": 25,
@@ -218,7 +218,7 @@
       "name": "Atlanta",
       "mascot": "Hawks",
       "abbreviation": "ATL",
-      "wins": 16
+      "wins": 17
     },
     "BOS": {
       "team_id": 1,
@@ -260,7 +260,7 @@
       "name": "Dallas",
       "mascot": "Mavericks",
       "abbreviation": "DAL",
-      "wins": 15
+      "wins": 16
     },
     "DEN": {
       "team_id": 16,
@@ -386,7 +386,7 @@
       "name": "Portland",
       "mascot": "Trailblazers",
       "abbreviation": "POR",
-      "wins": 16
+      "wins": 17
     },
     "SAC": {
       "team_id": 25,
