@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T13:50:42.450Z",
+  "lastUpdated": "2026-12-23T05:19:19.356Z",
   "teams": [
     {
       "team_id": 11,
@@ -62,7 +62,7 @@
       "name": "Detroit",
       "mascot": "Pistons",
       "abbreviation": "DET",
-      "wins": 16
+      "wins": 17
     },
     {
       "team_id": 21,
@@ -209,7 +209,7 @@
       "name": "Washington",
       "mascot": "Wizards",
       "abbreviation": "WAS",
-      "wins": 10
+      "wins": 11
     }
   ],
   "teamsByAbbr": {
@@ -274,7 +274,7 @@
       "name": "Detroit",
       "mascot": "Pistons",
       "abbreviation": "DET",
-      "wins": 16
+      "wins": 17
     },
     "GSW": {
       "team_id": 21,
@@ -421,7 +421,7 @@
       "name": "Washington",
       "mascot": "Wizards",
       "abbreviation": "WAS",
-      "wins": 10
+      "wins": 11
     }
   }
 }
