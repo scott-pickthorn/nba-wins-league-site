@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T05:19:19.356Z",
+  "lastUpdated": "2026-12-23T13:20:49.768Z",
   "teams": [
     {
       "team_id": 11,
@@ -48,7 +48,7 @@
       "name": "Dallas",
       "mascot": "Mavericks",
       "abbreviation": "DAL",
-      "wins": 16
+      "wins": 17
     },
     {
       "team_id": 16,
@@ -260,7 +260,7 @@
       "name": "Dallas",
       "mascot": "Mavericks",
       "abbreviation": "DAL",
-      "wins": 16
+      "wins": 17
     },
     "DEN": {
       "team_id": 16,
