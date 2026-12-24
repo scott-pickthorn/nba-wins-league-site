@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T05:25:08.510Z",
+  "lastUpdated": "2026-12-24T13:29:18.037Z",
   "teams": [
     {
       "team_id": 11,
@@ -48,14 +48,14 @@
       "name": "Dallas",
       "mascot": "Mavericks",
       "abbreviation": "DAL",
-      "wins": 17
+      "wins": 18
     },
     {
       "team_id": 16,
       "name": "Denver",
       "mascot": "Nuggets",
       "abbreviation": "DEN",
-      "wins": 15
+      "wins": 16
     },
     {
       "team_id": 8,
@@ -90,7 +90,7 @@
       "name": "LA",
       "mascot": "Clippers",
       "abbreviation": "LAC",
-      "wins": 5
+      "wins": 6
     },
     {
       "team_id": 23,
@@ -260,14 +260,14 @@
       "name": "Dallas",
       "mascot": "Mavericks",
       "abbreviation": "DAL",
-      "wins": 17
+      "wins": 18
     },
     "DEN": {
       "team_id": 16,
       "name": "Denver",
       "mascot": "Nuggets",
       "abbreviation": "DEN",
-      "wins": 15
+      "wins": 16
     },
     "DET": {
       "team_id": 8,
@@ -302,7 +302,7 @@
       "name": "LA",
       "mascot": "Clippers",
       "abbreviation": "LAC",
-      "wins": 5
+      "wins": 6
     },
     "LAL": {
       "team_id": 23,
