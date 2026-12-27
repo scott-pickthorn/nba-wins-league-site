@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T12:39:10.854Z",
+  "lastUpdated": "2026-12-27T04:54:01.051Z",
   "teams": [
     {
       "team_id": 11,
@@ -20,14 +20,14 @@
       "name": "Brooklyn",
       "mascot": "Nets",
       "abbreviation": "BKN",
-      "wins": 11
+      "wins": 12
     },
     {
       "team_id": 12,
       "name": "Charlotte",
       "mascot": "Hornets",
       "abbreviation": "CHA",
-      "wins": 11
+      "wins": 12
     },
     {
       "team_id": 6,
@@ -48,7 +48,7 @@
       "name": "Dallas",
       "mascot": "Mavericks",
       "abbreviation": "DAL",
-      "wins": 18
+      "wins": 19
     },
     {
       "team_id": 16,
@@ -62,7 +62,7 @@
       "name": "Detroit",
       "mascot": "Pistons",
       "abbreviation": "DET",
-      "wins": 17
+      "wins": 18
     },
     {
       "team_id": 21,
@@ -83,7 +83,7 @@
       "name": "Indiana",
       "mascot": "Pacers",
       "abbreviation": "IND",
-      "wins": 13
+      "wins": 14
     },
     {
       "team_id": 22,
@@ -153,7 +153,7 @@
       "name": "Orlando",
       "mascot": "Magic",
       "abbreviation": "ORL",
-      "wins": 15
+      "wins": 16
     },
     {
       "team_id": 4,
@@ -209,7 +209,7 @@
       "name": "Washington",
       "mascot": "Wizards",
       "abbreviation": "WAS",
-      "wins": 11
+      "wins": 12
     }
   ],
   "teamsByAbbr": {
@@ -232,14 +232,14 @@
       "name": "Brooklyn",
       "mascot": "Nets",
       "abbreviation": "BKN",
-      "wins": 11
+      "wins": 12
     },
     "CHA": {
       "team_id": 12,
       "name": "Charlotte",
       "mascot": "Hornets",
       "abbreviation": "CHA",
-      "wins": 11
+      "wins": 12
     },
     "CHI": {
       "team_id": 6,
@@ -260,7 +260,7 @@
       "name": "Dallas",
       "mascot": "Mavericks",
       "abbreviation": "DAL",
-      "wins": 18
+      "wins": 19
     },
     "DEN": {
       "team_id": 16,
@@ -274,7 +274,7 @@
       "name": "Detroit",
       "mascot": "Pistons",
       "abbreviation": "DET",
-      "wins": 17
+      "wins": 18
     },
     "GSW": {
       "team_id": 21,
@@ -295,7 +295,7 @@
       "name": "Indiana",
       "mascot": "Pacers",
       "abbreviation": "IND",
-      "wins": 13
+      "wins": 14
     },
     "LAC": {
       "team_id": 22,
@@ -365,7 +365,7 @@
       "name": "Orlando",
       "mascot": "Magic",
       "abbreviation": "ORL",
-      "wins": 15
+      "wins": 16
     },
     "PHI": {
       "team_id": 4,
@@ -421,7 +421,7 @@
       "name": "Washington",
       "mascot": "Wizards",
       "abbreviation": "WAS",
-      "wins": 11
+      "wins": 12
     }
   }
 }
