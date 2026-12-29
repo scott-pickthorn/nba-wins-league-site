@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T15:52:58.831Z",
+  "lastUpdated": "2026-12-29T06:26:36.225Z",
   "teams": [
     {
       "team_id": 11,
@@ -13,7 +13,7 @@
       "name": "Boston",
       "mascot": "Celtics",
       "abbreviation": "BOS",
-      "wins": 23
+      "wins": 24
     },
     {
       "team_id": 2,
@@ -125,7 +125,7 @@
       "name": "Minnesota",
       "mascot": "Timberwolves",
       "abbreviation": "MIN",
-      "wins": 21
+      "wins": 22
     },
     {
       "team_id": 29,
@@ -167,7 +167,7 @@
       "name": "Phoenix",
       "mascot": "Suns",
       "abbreviation": "PHX",
-      "wins": 15
+      "wins": 16
     },
     {
       "team_id": 19,
@@ -195,7 +195,7 @@
       "name": "Toronto",
       "mascot": "Raptors",
       "abbreviation": "TOR",
-      "wins": 12
+      "wins": 13
     },
     {
       "team_id": 20,
@@ -225,7 +225,7 @@
       "name": "Boston",
       "mascot": "Celtics",
       "abbreviation": "BOS",
-      "wins": 23
+      "wins": 24
     },
     "BKN": {
       "team_id": 2,
@@ -337,7 +337,7 @@
       "name": "Minnesota",
       "mascot": "Timberwolves",
       "abbreviation": "MIN",
-      "wins": 21
+      "wins": 22
     },
     "NOP": {
       "team_id": 29,
@@ -379,7 +379,7 @@
       "name": "Phoenix",
       "mascot": "Suns",
       "abbreviation": "PHX",
-      "wins": 15
+      "wins": 16
     },
     "POR": {
       "team_id": 19,
@@ -407,7 +407,7 @@
       "name": "Toronto",
       "mascot": "Raptors",
       "abbreviation": "TOR",
-      "wins": 12
+      "wins": 13
     },
     "UTA": {
       "team_id": 20,
