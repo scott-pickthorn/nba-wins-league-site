@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T05:32:36.168Z",
+  "lastUpdated": "2026-12-30T13:51:25.539Z",
   "teams": [
     {
       "team_id": 11,
@@ -97,7 +97,7 @@
       "name": "Los Angeles",
       "mascot": "Lakers",
       "abbreviation": "LAL",
-      "wins": 24
+      "wins": 25
     },
     {
       "team_id": 28,
@@ -160,7 +160,7 @@
       "name": "Philadelphia",
       "mascot": "76ers",
       "abbreviation": "PHI",
-      "wins": 21
+      "wins": 22
     },
     {
       "team_id": 24,
@@ -174,7 +174,7 @@
       "name": "Portland",
       "mascot": "Trailblazers",
       "abbreviation": "POR",
-      "wins": 17
+      "wins": 18
     },
     {
       "team_id": 25,
@@ -309,7 +309,7 @@
       "name": "Los Angeles",
       "mascot": "Lakers",
       "abbreviation": "LAL",
-      "wins": 24
+      "wins": 25
     },
     "MEM": {
       "team_id": 28,
@@ -372,7 +372,7 @@
       "name": "Philadelphia",
       "mascot": "76ers",
       "abbreviation": "PHI",
-      "wins": 21
+      "wins": 22
     },
     "PHX": {
       "team_id": 24,
@@ -386,7 +386,7 @@
       "name": "Portland",
       "mascot": "Trailblazers",
       "abbreviation": "POR",
-      "wins": 17
+      "wins": 18
     },
     "SAC": {
       "team_id": 25,
