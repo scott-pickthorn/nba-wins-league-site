@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-29T06:26:36.225Z",
+  "lastUpdated": "2026-12-30T05:32:36.168Z",
   "teams": [
     {
       "team_id": 11,
       "name": "Atlanta",
       "mascot": "Hawks",
       "abbreviation": "ATL",
-      "wins": 18
+      "wins": 19
     },
     {
       "team_id": 1,
@@ -27,7 +27,7 @@
       "name": "Charlotte",
       "mascot": "Hornets",
       "abbreviation": "CHA",
-      "wins": 13
+      "wins": 14
     },
     {
       "team_id": 6,
@@ -48,7 +48,7 @@
       "name": "Dallas",
       "mascot": "Mavericks",
       "abbreviation": "DAL",
-      "wins": 19
+      "wins": 20
     },
     {
       "team_id": 16,
@@ -83,7 +83,7 @@
       "name": "Indiana",
       "mascot": "Pacers",
       "abbreviation": "IND",
-      "wins": 14
+      "wins": 15
     },
     {
       "team_id": 22,
@@ -146,7 +146,7 @@
       "name": "Oklahoma City",
       "mascot": "Thunder",
       "abbreviation": "OKC",
-      "wins": 18
+      "wins": 19
     },
     {
       "team_id": 14,
@@ -188,7 +188,7 @@
       "name": "San Antonio",
       "mascot": "Spurs",
       "abbreviation": "SAS",
-      "wins": 28
+      "wins": 29
     },
     {
       "team_id": 5,
@@ -218,7 +218,7 @@
       "name": "Atlanta",
       "mascot": "Hawks",
       "abbreviation": "ATL",
-      "wins": 18
+      "wins": 19
     },
     "BOS": {
       "team_id": 1,
@@ -239,7 +239,7 @@
       "name": "Charlotte",
       "mascot": "Hornets",
       "abbreviation": "CHA",
-      "wins": 13
+      "wins": 14
     },
     "CHI": {
       "team_id": 6,
@@ -260,7 +260,7 @@
       "name": "Dallas",
       "mascot": "Mavericks",
       "abbreviation": "DAL",
-      "wins": 19
+      "wins": 20
     },
     "DEN": {
       "team_id": 16,
@@ -295,7 +295,7 @@
       "name": "Indiana",
       "mascot": "Pacers",
       "abbreviation": "IND",
-      "wins": 14
+      "wins": 15
     },
     "LAC": {
       "team_id": 22,
@@ -358,7 +358,7 @@
       "name": "Oklahoma City",
       "mascot": "Thunder",
       "abbreviation": "OKC",
-      "wins": 18
+      "wins": 19
     },
     "ORL": {
       "team_id": 14,
@@ -400,7 +400,7 @@
       "name": "San Antonio",
       "mascot": "Spurs",
       "abbreviation": "SAS",
-      "wins": 28
+      "wins": 29
     },
     "TOR": {
       "team_id": 5,
